@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "training_only_normalization_verified": true,
+  "validation_only_checkpoint_selection_verified": true,
+  "source_and_dataset_provenance_verified": true,
+  "seed_aggregation_verified": true,
+  "evaluation_rows": 28,
+  "checkpoints": [
+    {
+      "kind": "mlp",
+      "seed": 42,
+      "sha256": "01e7ddce982db3b3c4102eec239647d68ff29d75dc6df07ee5a69200ba2294ff",
+      "validation_selected_epoch": 46
+    },
+    {
+      "kind": "mlp",
+      "seed": 43,
+      "sha256": "727c94a3473324d331252b48323545684902b80201981946e3635dc50d4e3671",
+      "validation_selected_epoch": 8
+    },
+    {
+      "kind": "mlp",
+      "seed": 44,
+      "sha256": "868d1501a85bd6a941092379c3c9a2cf05d2eac56a9666431bdcb68b3dfdd217",
+      "validation_selected_epoch": 14
+    },
+    {
+      "kind": "residual",
+      "seed": 42,
+      "sha256": "b8fcbae7dc7ee6e5fe62d6c8b63fd4f838e7b3f9bfa2fbb8dbeb25a52d36c658",
+      "validation_selected_epoch": 14
+    },
+    {
+      "kind": "residual",
+      "seed": 43,
+      "sha256": "a7918a27d07339edb89ec3f67a12dfc744448571a94b4d502822fbc72ec78ae3",
+      "validation_selected_epoch": 17
+    },
+    {
+      "kind": "residual",
+      "seed": 44,
+      "sha256": "f85e8ab5d783db4f16d7f13432896c4a58e287cb51d89a76a59ae2ecf06baf8e",
+      "validation_selected_epoch": 18
+    }
+  ]
+}

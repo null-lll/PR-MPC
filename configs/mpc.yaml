@@ -1,0 +1,36 @@
+# Frozen-model closed-loop experiment; no model updates or test-based tuning.
+seed: 20261127
+device: cpu
+torch_threads: 1
+duration_seconds: 5.0
+task_seeds: [7001, 7002, 7003, 7004, 7005]
+conditions: [test, ood_payload, ood_damping, ood_joint]
+training_seeds: [42, 43, 44]
+control_dt: 0.02
+planner:
+  method: local_linear_qp
+  horizon: 20
+  qp_solver: dense_active_set
+  qp_max_iterations: 200
+  finite_difference_step: 0.00001
+  # The following CEM settings retain the nonlinear development baseline.
+  candidates: 256
+  elites: 32
+  iterations: 4
+  rk4_substeps: 1
+  noise_knots: 6
+  initial_std: 2.0
+  minimum_std: 0.1
+  smoothing: 0.1
+  torque_limit: 8.0
+  position_weight: 10.0
+  velocity_weight: 0.1
+  torque_weight: 0.001
+  terminal_multiplier: 1.0
+  proposal_kp: [5.0, 1.2]
+  proposal_kd: [0.8, 0.12]
+success:
+  position_rmse_rad: 0.1
+  maximum_position_error_rad: 0.35
+  divergence_position_rad: 6.283185307179586
+  divergence_velocity_rad_s: 40.0

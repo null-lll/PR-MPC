@@ -1,0 +1,305 @@
+{
+  "integrity_passed": true,
+  "finite_values_passed": true,
+  "trajectory_split_disjointness_passed": true,
+  "paired_ood_checks_passed": true,
+  "replayed_transitions": 54,
+  "replay_tolerance": {
+    "rtol": 1e-10,
+    "atol": 1e-10
+  },
+  "total_trajectories": 260,
+  "total_transitions": 65000,
+  "npz_total_bytes": 10040668,
+  "splits": {
+    "train": {
+      "trajectories": 160,
+      "transitions": 40000,
+      "state_min": [
+        -1.8910943277729184,
+        -1.6252346766631307,
+        -6.663407939671212,
+        -16.921818457230415
+      ],
+      "state_max": [
+        1.499214195123566,
+        1.9566583255645618,
+        7.0746061185547555,
+        13.185641513059277
+      ],
+      "action_min": [
+        -6.863218286209149,
+        -1.4363569883841911
+      ],
+      "action_max": [
+        6.421215198282709,
+        1.642619449478308
+      ],
+      "torque_clipped_fraction": 0.0,
+      "payload_kg_range": [
+        0.05018407654044338,
+        0.1998023006537688
+      ],
+      "damping_range": [
+        0.05028451304721169,
+        0.14948885261881908
+      ],
+      "policies": {
+        "smooth_random_torque": 80,
+        "sine_tracking_pd": 80
+      },
+      "nominal_one_step_rmse_per_state": [
+        0.0004097102358507425,
+        0.0012783647849129304,
+        0.039430753601094486,
+        0.12277910879349072
+      ],
+      "acceleration_residual_rms": [
+        2.2042057097849335,
+        6.903059329858661
+      ]
+    },
+    "validation": {
+      "trajectories": 20,
+      "transitions": 5000,
+      "state_min": [
+        -1.2698539085992055,
+        -1.3787550736990761,
+        -5.31881061428153,
+        -13.738301121386776
+      ],
+      "state_max": [
+        1.096346923042162,
+        1.4635874219075333,
+        6.34511782780465,
+        12.976950805866014
+      ],
+      "action_min": [
+        -2.6013432690087654,
+        -1.4642666714180708
+      ],
+      "action_max": [
+        5.912463514603087,
+        0.9605150487392332
+      ],
+      "torque_clipped_fraction": 0.0,
+      "payload_kg_range": [
+        0.05348669258785851,
+        0.1941402078790005
+      ],
+      "damping_range": [
+        0.05310788823388051,
+        0.14215461826452042
+      ],
+      "policies": {
+        "smooth_random_torque": 10,
+        "sine_tracking_pd": 10
+      },
+      "nominal_one_step_rmse_per_state": [
+        0.0004386462642574482,
+        0.001355600126028812,
+        0.04212796914949089,
+        0.1299865281402113
+      ],
+      "acceleration_residual_rms": [
+        2.3687324781071397,
+        7.342112198671871
+      ]
+    },
+    "test": {
+      "trajectories": 20,
+      "transitions": 5000,
+      "state_min": [
+        -0.9694601891543142,
+        -1.606729540555176,
+        -4.874644767279706,
+        -11.383882521482581
+      ],
+      "state_max": [
+        1.0434481680163121,
+        1.5505159972612443,
+        5.79714157551141,
+        16.160596753600338
+      ],
+      "action_min": [
+        -4.436263863856131,
+        -1.4518654073304946
+      ],
+      "action_max": [
+        7.921442706600577,
+        1.6111524630031804
+      ],
+      "torque_clipped_fraction": 0.0,
+      "payload_kg_range": [
+        0.05510431896469789,
+        0.19601950035523263
+      ],
+      "damping_range": [
+        0.05589183079695297,
+        0.14239166310486773
+      ],
+      "policies": {
+        "smooth_random_torque": 10,
+        "sine_tracking_pd": 10
+      },
+      "nominal_one_step_rmse_per_state": [
+        0.0005205424561262413,
+        0.0016411024590230593,
+        0.050044914001448,
+        0.15747571597049978
+      ],
+      "acceleration_residual_rms": [
+        2.807146173858325,
+        8.880805847724027
+      ]
+    },
+    "ood_payload": {
+      "trajectories": 20,
+      "transitions": 5000,
+      "state_min": [
+        -0.9478286815393916,
+        -1.2649255387323748,
+        -4.488112981224844,
+        -12.68226751368719
+      ],
+      "state_max": [
+        0.9192168835069604,
+        1.2840632566097394,
+        6.48975639302633,
+        14.506953763563672
+      ],
+      "action_min": [
+        -4.436263863856131,
+        -1.4518654073304946
+      ],
+      "action_max": [
+        7.921442706600577,
+        1.6111524630031804
+      ],
+      "torque_clipped_fraction": 0.0,
+      "payload_kg_range": [
+        0.3068057586195972,
+        0.4946926671403101
+      ],
+      "damping_range": [
+        0.05589183079695297,
+        0.14239166310486773
+      ],
+      "policies": {
+        "smooth_random_torque": 10,
+        "sine_tracking_pd": 10
+      },
+      "nominal_one_step_rmse_per_state": [
+        0.001061288875002664,
+        0.00309028631804684,
+        0.10288169014150451,
+        0.29751633720524195
+      ],
+      "acceleration_residual_rms": [
+        5.630787545076919,
+        16.59943006711942
+      ]
+    },
+    "ood_damping": {
+      "trajectories": 20,
+      "transitions": 5000,
+      "state_min": [
+        -0.7805973853780056,
+        -0.8620703089865043,
+        -3.2325111448513657,
+        -4.705489071055214
+      ],
+      "state_max": [
+        0.7013017496646246,
+        0.8715513639366541,
+        3.6815581888643814,
+        5.420315933163706
+      ],
+      "action_min": [
+        -4.436263863856131,
+        -1.4518654073304946
+      ],
+      "action_max": [
+        7.921442706600577,
+        1.6111524630031804
+      ],
+      "torque_clipped_fraction": 0.0,
+      "payload_kg_range": [
+        0.05510431896469789,
+        0.19601950035523263
+      ],
+      "damping_range": [
+        0.20589183079695297,
+        0.29239166310486775
+      ],
+      "policies": {
+        "smooth_random_torque": 10,
+        "sine_tracking_pd": 10
+      },
+      "nominal_one_step_rmse_per_state": [
+        0.0011389909811605492,
+        0.0035341983678170846,
+        0.1091931804035741,
+        0.3385326112193457
+      ],
+      "acceleration_residual_rms": [
+        6.172634701168287,
+        19.182289095888763
+      ]
+    },
+    "ood_joint": {
+      "trajectories": 20,
+      "transitions": 5000,
+      "state_min": [
+        -0.770203370587111,
+        -0.8207731383776812,
+        -2.910231655840281,
+        -4.882258399728943
+      ],
+      "state_max": [
+        0.7013017496646246,
+        0.8323854051619579,
+        3.160274249642902,
+        4.696766801842815
+      ],
+      "action_min": [
+        -4.436263863856131,
+        -1.4518654073304946
+      ],
+      "action_max": [
+        7.921442706600577,
+        1.6111524630031804
+      ],
+      "torque_clipped_fraction": 0.0,
+      "payload_kg_range": [
+        0.3068057586195972,
+        0.4946926671403101
+      ],
+      "damping_range": [
+        0.20589183079695297,
+        0.29239166310486775
+      ],
+      "policies": {
+        "smooth_random_torque": 10,
+        "sine_tracking_pd": 10
+      },
+      "nominal_one_step_rmse_per_state": [
+        0.0013196110125166265,
+        0.003843396212437462,
+        0.12677402276450522,
+        0.36778967340546165
+      ],
+      "acceleration_residual_rms": [
+        7.1229977121051995,
+        20.884611176670028
+      ]
+    }
+  },
+  "quality_warnings": [],
+  "limitations": [
+    "Simulation state data; no real robot, images, noise or contact.",
+    "Held-out parameter tests in the same simulator are not sim-to-real evidence.",
+    "Nominal prediction errors here are data checks, not trained-model results.",
+    "Policies cover a limited excitation distribution; test new control policies separately."
+  ]
+}

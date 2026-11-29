@@ -1,0 +1,9 @@
+{
+  "path": "data/arm_v1_20261126_110200",
+  "manifest": "data/arm_v1_20261126_110200/manifest.json",
+  "quality_report": "data/arm_v1_20261126_110200/quality_report.json",
+  "total_trajectories": 260,
+  "total_transitions": 65000,
+  "selection_reason": "Passed integrity, paired OOD and 54 transition replay checks; no torque clipping observed.",
+  "pilot_not_selected": "data/arm_v1_20261126_105857"
+}

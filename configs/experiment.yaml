@@ -1,0 +1,55 @@
+project: physics-residual-mpc
+seed: 42
+device: auto
+simulation:
+  model: assets/two_link_arm.xml
+  timestep: 0.002
+  control_dt: 0.02
+  episode_seconds: 5.0
+  torque_limit: 8.0
+  nominal_payload_kg: 0.1
+  nominal_joint_damping: 0.1
+data:
+  # Split complete trajectories, never randomly split adjacent transitions.
+  train_trajectories: 160
+  validation_trajectories: 20
+  test_trajectories: 20
+  ood_trajectories: 20  # Each of payload-only, damping-only and joint perturbation.
+  policies: [smooth_random_torque, sine_tracking_pd]
+  tracking_kp: [5.0, 1.2]
+  tracking_kd: [0.8, 0.12]
+  train_payload_kg: [0.05, 0.2]
+  ood_payload_kg: [0.3, 0.5]
+  train_joint_damping: [0.05, 0.15]
+  ood_joint_damping: [0.2, 0.3]
+  directory: data
+model:
+  state_dim: 4
+  action_dim: 2
+  hidden_dim: 128
+  hidden_layers: 2
+  residual_target: acceleration
+  input_encoding: sin_cos_angles_velocity_torque
+training:
+  batch_size: 256
+  epochs: 100
+  learning_rate: 0.001
+  weight_decay: 0.00001
+  seeds: [42, 43, 44]
+  early_stopping_patience: 20
+  gradient_clip_norm: 10.0
+mpc:
+  # Nonlinear CEM prototype; formal closed-loop protocol is configs/mpc.yaml.
+  horizon: 20
+  candidates: 256
+  elites: 32
+  iterations: 4
+  position_weight: 10.0
+  velocity_weight: 0.1
+  torque_weight: 0.001
+evaluation:
+  rollout_steps: [1, 10, 50]
+  rollout_start_stride: 10
+  data_fractions: [0.1, 0.25, 0.5, 1.0]
+  metrics: [state_rmse, tracking_rmse, control_latency_ms, torque_rms]
+  output_directory: outputs
